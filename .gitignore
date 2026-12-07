@@ -1,0 +1,26 @@
+# macOS & Finder
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager & Build Outputs
+.build/
+.swiftpm/
+build/
+DerivedData/
+
+# Xcode
+*.xcuserdata
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+
+# Misc
+*.log
+.env
