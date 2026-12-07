@@ -1,6 +1,6 @@
 # AuraBar
 
-面向 **macOS** 的原生菜单栏 / 悬浮灵动音乐胶囊应用（灵感来自 [Yourkaikai/Melos](https://github.com/Yourkaikai/Melos)），使用 **Swift + AppKit + SwiftUI + CoreAudio** 原生打造，发布包仅 `1.5 MB`。
+面向 **macOS** 的原生菜单栏 / 悬浮灵动音乐胶囊应用，使用 **Swift + AppKit + SwiftUI + CoreAudio** 原生打造，发布包仅 `1.5 MB`。
 
 ![AuraBar 主视觉](assets/marketing/01_hero_banner.png)
 
